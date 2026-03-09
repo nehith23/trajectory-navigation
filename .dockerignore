@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+*.egg-info
+build/
+install/
+log/
+Robotics_Assignment_Navigation.pdf

@@ -1,0 +1,31 @@
+# ============================================================================
+# Parameters for the trajectory_nav pipeline
+# ============================================================================
+
+waypoint_publisher:
+  ros__parameters:
+    # S-curve waypoints (x, y in meters, odom frame)
+    waypoints_x: [0.0, 1.0, 2.0, 3.0, 4.0, 4.5, 4.5, 4.0, 3.0, 2.0]
+    waypoints_y: [0.0, 0.0, 0.5, 1.5, 2.0, 3.0, 4.0, 4.5, 4.5, 4.0]
+
+path_smoother:
+  ros__parameters:
+    num_samples: 200            # Number of points on the smoothed path
+
+trajectory_generator:
+  ros__parameters:
+    v_max: 0.18                 # Max linear velocity (m/s), slightly below TB3 limit
+    a_max: 0.4                  # Max linear acceleration (m/s²)
+    dt: 0.05                    # Trajectory sampling interval (s)
+
+trajectory_controller:
+  ros__parameters:
+    lookahead_distance: 0.3     # Pure Pursuit look-ahead (m)
+    max_linear_vel: 0.22        # Hardware velocity limit (m/s)
+    max_angular_vel: 2.84       # Hardware angular velocity limit (rad/s)
+    goal_tolerance: 0.08        # Goal arrival threshold (m)
+    control_rate: 20.0          # Control loop frequency (Hz)
+    # Obstacle avoidance (extra credit)
+    obstacle_stop_distance: 0.20     # Full stop if obstacle closer (m)
+    obstacle_slowdown_distance: 0.50 # Start slowing at this distance (m)
+    obstacle_cone_angle: 0.785       # Forward detection cone half-angle (rad, π/4)
