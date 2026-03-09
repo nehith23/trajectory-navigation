@@ -1,6 +1,7 @@
 from setuptools import setup
 import os
 from glob import glob
+from pathlib import Path as FilePath
 
 package_name = 'trajectory_nav'
 
@@ -16,6 +17,8 @@ setup(
             glob(os.path.join('launch', '*launch.[pxy][yma]*'))),
         (os.path.join('share', package_name, 'config'),
             glob(os.path.join('config', '*.yaml'))),
+        (os.path.join('share', package_name, 'rviz'),
+            glob(os.path.join('rviz', '*.rviz'))),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -30,6 +33,7 @@ setup(
             'path_smoother = trajectory_nav.path_smoother_node:main',
             'trajectory_generator = trajectory_nav.trajectory_generator_node:main',
             'trajectory_controller = trajectory_nav.trajectory_controller_node:main',
+            'robot_path_tracker = trajectory_nav.robot_path_tracker_node:main',
         ],
     },
 )
