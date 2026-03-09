@@ -282,8 +282,11 @@ Error handling is tested with `pytest.raises` for invalid inputs (too few waypoi
     └── tracking_performance.png
 ```
 
+[![Watch the demo](thumbnail.png)](https://drive.google.com/file/d/YOUR_FILE_ID/view)
+
 ---
 
 ## License
 
 MIT
+
