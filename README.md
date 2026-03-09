@@ -30,6 +30,11 @@ A complete ROS2 Humble package implementing **path smoothing**, **trajectory gen
                     └─────────────────────┘
 ```
 
+
+[![Watch the demo](thumbnail.png)](https://drive.google.com/file/d/YOUR_FILE_ID/view)
+
+
+
 ### Module Separation
 
 The codebase cleanly separates **algorithm logic** from **ROS2 integration**:
@@ -281,9 +286,6 @@ Error handling is tested with `pytest.raises` for invalid inputs (too few waypoi
     ├── curvature_heading.png
     └── tracking_performance.png
 ```
-
-[![Watch the demo](thumbnail.png)](https://drive.google.com/file/d/YOUR_FILE_ID/view)
-
 ---
 
 ## License
