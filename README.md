@@ -226,7 +226,7 @@ This project was developed with assistance from an **AI coding assistant** (Clau
 - Drafting documentation and README structure
 - Debugging build and dependency issues
 
-All algorithmic design choices (cubic splines with arc-length parameterization, trapezoidal velocity profiles, Pure Pursuit controller) and architectural decisions (core module / ROS node separation) were made by the developer based on robotics domain knowledge from the UCL MSc Robotics programme.
+All core implementations, algorithmic design choices (cubic splines with arc-length parameterization, trapezoidal velocity profiles, Pure Pursuit controller) and architectural decisions (core module / ROS node separation) were made by the developer based on robotics domain knowledge from the UCL MSc Robotics programme.
 
 ---
 
