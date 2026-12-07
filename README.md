@@ -31,7 +31,7 @@ A complete ROS2 Humble package implementing **path smoothing**, **trajectory gen
 ```
 
 
-[![Watch the demo](thumbnail.png)]([https://drive.google.com/file/d/YOUR_FILE_ID/view](https://drive.google.com/file/d/1JbXbio7Grr8tMlbNiJiTOC1crZEVwCW1/view?usp=drive_link))
+[Watch the demo (MP4, 193 MB)](https://drive.google.com/file/d/1JbXbio7Grr8tMlbNiJiTOC1crZEVwCW1/view?usp=drive_link)
 
 
 
